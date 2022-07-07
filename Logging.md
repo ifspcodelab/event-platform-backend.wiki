@@ -9,18 +9,26 @@ O projeto adota o framework [Logback](https://logback.qos.ch) presente no `sprin
 ## Logging Levels
 
 ### Fatal
+Eventos que param a aplicação por completo.
 
 ### Error
+Eventos que não param por completo a aplicação, mas que geram algum tipo de exceção. Devem sempre ser logados.
 
 ### Warning
+Eventos que não param por completo a aplicação, mas que deveriam ser informados a equipe de desenvolvimento e sustentação do software.
 
 ### Info
+Eventos importantes para equipe que está mantendo a aplicação em produção e outros ambientes. Exemplos: criação de usuários, rastreamento de comportamento (criar usuários, enviar e-mail, confirmar e-mail).
+
+***
 
 ### Debug
+Informações para desenvolvedores. Em geral não devem estar habilitados em produção.
 
 ### Trace
+Informações para desenvolvedores, mas em um nível mais específico/fino que o debug. Em geral não devem estar habilitados em produção.
 
-## Level Padrão no Spring Boot
+## Level default no Spring Boot
 O log padrão definido em uma aplicação spring é o Info. Para mudar o level podemos alterar o arquivo `application.yml`
 
 ```yml
